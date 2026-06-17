@@ -1,0 +1,7 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/create-conversation/route": "app/api/create-conversation/route.js",
+  "/conversation/[id]/page": "app/conversation/[id]/page.js",
+  "/page": "app/page.js",
+  "/api/get-conversation/route": "app/api/get-conversation/route.js"
+}
